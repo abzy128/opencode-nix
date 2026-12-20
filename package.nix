@@ -9,24 +9,24 @@
 }:
 
 let
-  version = "2.6.5";
+  version = "2.6.6";
 
   platformMap = {
     "x86_64-linux" = {
       asset = "opencode-linux-x64.tar.gz";
-      hash = "0s66aw43xyhymw88q2wnx9ydhni9yasiysjjma8jdsq520q98p6g";
+      hash = "0bh7lmmbrj1jk7h3lmjq2k215aqrwhdm0wp4zd5140rgb983kjb6";
     };
     "aarch64-linux" = {
       asset = "opencode-linux-arm64.tar.gz";
-      hash = "006b3gbwxx7ja5ayg3nxnqwy74qq6vgbi4ddajilbsllga9zy3jf";
+      hash = "18mvcw52x1yri21zrwhss7bkk8jixfwqhcr5r45gyf1dxxrrcfsh";
     };
     "x86_64-darwin" = {
       asset = "opencode-darwin-x64.zip";
-      hash = "055zxa3361yp39akmnpjr1b30wa8n159v1la25w2zl0mhr9rql9z";
+      hash = "1ahw2crzz6vy8lvf3xhgyrvkwgxq0rnw2qd7f0mx5kshwncqahia";
     };
     "aarch64-darwin" = {
       asset = "opencode-darwin-arm64.zip";
-      hash = "10ah91z3if3hxsg4hm7azc5b82jc6iqga81k9i8yy0cvp5py70m3";
+      hash = "0g956v3f8zbi66ykx2scp5r2iyxp8rk0grrjqiqq708ax5r3jx5v";
     };
   };
 
